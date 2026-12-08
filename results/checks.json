@@ -1,0 +1,64 @@
+{
+ "silence_probe": {
+  "naive_mixing": {
+   "kn": {
+    "mixes_used": 16,
+    "nn_accuracy": 0.7929168149541713,
+    "chance": 0.41332606770961927,
+    "excess_over_chance": 0.37959074724455205
+   },
+   "hi": {
+    "mixes_used": 12,
+    "nn_accuracy": 0.9259598950150058,
+    "chance": 0.4629623869497339,
+    "excess_over_chance": 0.46299750806527185
+   },
+   "en": {
+    "mixes_used": 13,
+    "nn_accuracy": 0.8727579467517549,
+    "chance": 0.44997574964138437,
+    "excess_over_chance": 0.4227821971103705
+   }
+  },
+  "clinicmix": {
+   "kn": {
+    "mixes_used": 16,
+    "nn_accuracy": 0.4763095566495381,
+    "chance": 0.4321757641207459,
+    "excess_over_chance": 0.04413379252879224
+   },
+   "hi": {
+    "mixes_used": 9,
+    "nn_accuracy": 0.6072985470446037,
+    "chance": 0.5514632193979784,
+    "excess_over_chance": 0.055835327646625355
+   },
+   "en": {
+    "mixes_used": 14,
+    "nn_accuracy": 0.6017777015394278,
+    "chance": 0.485858011867409,
+    "excess_over_chance": 0.11591968967201877
+   }
+  }
+ },
+ "one_voice_two_channels": {
+  "kn": {
+   "n": 60,
+   "triplet_accuracy": 0.8666666666666667,
+   "mean_cos_same_voice_diff_channel": 0.37793749074141186,
+   "mean_cos_diff_voice_same_channel": 0.2040297471607725
+  },
+  "hi": {
+   "n": 60,
+   "triplet_accuracy": 0.9,
+   "mean_cos_same_voice_diff_channel": 0.41474397107958794,
+   "mean_cos_diff_voice_same_channel": 0.219715757543842
+  },
+  "en": {
+   "n": 60,
+   "triplet_accuracy": 0.8833333333333333,
+   "mean_cos_same_voice_diff_channel": 0.28708978518843653,
+   "mean_cos_diff_voice_same_channel": 0.15781994654486578
+  }
+ }
+}

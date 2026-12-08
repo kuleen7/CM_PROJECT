@@ -1,0 +1,20 @@
+torch>=2.2
+torchaudio>=2.2
+numpy
+scipy
+pandas
+matplotlib
+soundfile
+jiwer
+rapidfuzz
+tqdm
+pyyaml
+huggingface_hub
+transformers
+faster-whisper
+speechbrain
+silero-vad
+scikit-learn
+noisereduce
+pyannote.audio   # optional, gated model: needs a Hugging Face token (see README)
+pytest

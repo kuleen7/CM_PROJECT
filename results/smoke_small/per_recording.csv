@@ -1,0 +1,13 @@
+mix,id,lang,snr_db,n_speakers,overlap_ratio,system,asr,enhancer,n_ref,n_hyp,cp_err,pooled_err,n_spk_ref,n_spk_hyp,att_matched,att_committed,att_unsure,att_wrong
+smoke,hi_s2_snr10.0_ov15_00,hi,10.0,2,0.0,whisper_alone,small,sepformer,189,178,243,133,2,1,60,60,0,28
+smoke,hi_s2_snr10.0_ov15_00,hi,10.0,2,0.0,oracle__raw__raw,small,sepformer,189,178,132,133,2,2,60,60,0,0
+smoke,hi_s2_snr10.0_ov15_00,hi,10.0,2,0.0,own__raw__raw,small,sepformer,189,178,235,133,2,2,60,59,1,28
+smoke,hi_s3_snr10.0_ov15_00,hi,10.0,3,0.0356687898089172,whisper_alone,small,sepformer,140,110,140,97,2,1,46,46,0,15
+smoke,hi_s3_snr10.0_ov15_00,hi,10.0,3,0.0356687898089172,oracle__raw__raw,small,sepformer,140,110,98,97,2,2,46,44,2,1
+smoke,hi_s3_snr10.0_ov15_00,hi,10.0,3,0.0356687898089172,own__raw__raw,small,sepformer,140,110,104,97,2,3,46,43,3,3
+smoke,kn_s2_snr10.0_ov15_00,kn,10.0,2,0.021416153031636975,whisper_alone,small,sepformer,89,37,89,89,2,1,0,0,0,0
+smoke,kn_s2_snr10.0_ov15_00,kn,10.0,2,0.021416153031636975,oracle__raw__raw,small,sepformer,89,37,89,89,2,2,0,0,0,0
+smoke,kn_s2_snr10.0_ov15_00,kn,10.0,2,0.021416153031636975,own__raw__raw,small,sepformer,89,37,89,89,2,2,0,0,0,0
+smoke,kn_s3_snr10.0_ov15_00,kn,10.0,3,0.0,whisper_alone,small,sepformer,82,32,82,82,3,1,0,0,0,0
+smoke,kn_s3_snr10.0_ov15_00,kn,10.0,3,0.0,oracle__raw__raw,small,sepformer,82,32,82,82,3,3,0,0,0,0
+smoke,kn_s3_snr10.0_ov15_00,kn,10.0,3,0.0,own__raw__raw,small,sepformer,82,32,82,82,3,2,0,0,0,0

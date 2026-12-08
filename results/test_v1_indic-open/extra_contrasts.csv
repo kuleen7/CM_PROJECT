@@ -1,0 +1,21 @@
+subset,contrast,diff_pts,ci95,excludes_zero,value_pct
+all 72 mixes,cleaning the WORDS audio (raw splitter): clean-words minus raw-words,2.73,"[1.07, 4.48]",True,
+all 72 mixes,cleaning the WHO audio (raw words): clean-who minus raw-who,1.22,"[-3.13, 5.37]",False,
+all 72 mixes,predicted best minus clean nothing,1.22,"[-3.13, 5.37]",False,
+all 72 mixes,predicted best minus clean everything,-3.26,"[-4.69, -1.92]",True,
+SNR 6 dB (24),cleaning the WORDS audio (raw splitter): clean-words minus raw-words,2.65,"[-0.94, 6.38]",False,
+SNR 6 dB (24),cleaning the WHO audio (raw words): clean-who minus raw-who,-1.45,"[-5.83, 3.32]",False,
+SNR 6 dB (24),predicted best minus clean nothing,-1.45,"[-5.83, 3.32]",False,
+SNR 6 dB (24),predicted best minus clean everything,-4.42,"[-7.08, -1.79]",True,
+SNR 12 dB (24),cleaning the WORDS audio (raw splitter): clean-words minus raw-words,5.31,"[2.91, 7.81]",True,
+SNR 12 dB (24),cleaning the WHO audio (raw words): clean-who minus raw-who,4.07,"[0.76, 8.16]",True,
+SNR 12 dB (24),predicted best minus clean nothing,4.07,"[0.76, 8.16]",True,
+SNR 12 dB (24),predicted best minus clean everything,-2.42,"[-4.63, -0.33]",True,
+SNR 20 dB (24),cleaning the WORDS audio (raw splitter): clean-words minus raw-words,0.19,"[-1.78, 2.25]",False,
+SNR 20 dB (24),cleaning the WHO audio (raw words): clean-who minus raw-who,1.06,"[-9.83, 11.68]",False,
+SNR 20 dB (24),predicted best minus clean nothing,1.06,"[-9.83, 11.68]",False,
+SNR 20 dB (24),predicted best minus clean everything,-2.94,"[-5.42, -0.65]",True,
+all,wrong-speaker rate own__raw__raw,,,,4.17
+all,wrong-speaker rate own__clean__raw,,,,5.51
+SNR 6,wrong-speaker rate own__raw__raw,,,,5.81
+SNR 6,wrong-speaker rate own__clean__raw,,,,5.26

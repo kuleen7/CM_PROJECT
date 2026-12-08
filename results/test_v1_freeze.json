@@ -1,0 +1,12 @@
+{
+ "frozen_at_local": "2026-12-08T04:47:34",
+ "prereg_sha256": "5fa0f77f529b479a29a1f5392025ae7eb85f479d1c4a9055b888e93312c11184",
+ "code_sha256": "c725b50d16def7a7452868eb5b65735bb98091bc0c1160db61c7d036c84e7198",
+ "test_fingerprint": {
+  "truth_manifest_sha256": "0907a65cf91e9a02b33936dca2458b28398336bfe632b1e6ecee04382eb590a7",
+  "audio_sha256": "6bd70a64f52465de73bde61beba746063e6f90c163cc055337347e2943dae7d4",
+  "n_mixes": 72
+ },
+ "git_head": "9f89fbee277e7b1c528f501941571f9167b189d6",
+ "git_dirty": true
+}

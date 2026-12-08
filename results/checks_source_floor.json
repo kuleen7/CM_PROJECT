@@ -1,0 +1,20 @@
+{
+ "en": {
+  "mixes_used": 16,
+  "nn_accuracy": 0.5129915045096544,
+  "chance": 0.42588195854422534,
+  "excess_over_chance": 0.08710954596542902
+ },
+ "hi": {
+  "mixes_used": 16,
+  "nn_accuracy": 0.5031654458038509,
+  "chance": 0.4162163230042133,
+  "excess_over_chance": 0.08694912279963762
+ },
+ "kn": {
+  "mixes_used": 16,
+  "nn_accuracy": 0.42640640804197905,
+  "chance": 0.3675456958728046,
+  "excess_over_chance": 0.058860712169174434
+ }
+}
